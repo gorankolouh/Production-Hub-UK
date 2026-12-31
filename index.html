@@ -4,10 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Production Hub — UK Digital & Production Agency</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Archivo';src:url('/fonts/archivo.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Inter';src:url('/fonts/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
 :root{
   --black:#0a0a0b; --panel:#131316; --panel-2:#1a1a1e; --line:#2a2a2f;
   --ink:#f2f1ee; --mute:#9a9ba1; --red:#c8102e; --blue:#012169; --royal:#1c3fae; --gold:#c9a24a;
@@ -224,6 +223,8 @@ footer{border-top:1px solid var(--line); padding:50px 0 30px;}
 .work-card::after{display:none;}
 .work-card img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s ease;}
 .work-card:hover img{transform:scale(1.05);}
+.form-priv{font-size:.88rem;line-height:1.5;color:var(--mute);margin:0}.form-priv a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1236px){.wrap.sec{padding-left:28px;padding-right:28px}}
 </style>
 </head>
 <body>
@@ -410,7 +411,7 @@ footer{border-top:1px solid var(--line); padding:50px 0 30px;}
           </select>
         </div>
         <div><label for="ms">Project details</label><textarea id="ms" name="message" placeholder="What are you looking to get made?"></textarea></div>
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true"><button class="btn btn-primary submit-btn" type="submit">Send enquiry</button>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true"><p class="form-priv">We use your details only to answer your enquiry. More in our <a href="/privacy.html">privacy policy</a>.</p><button class="btn btn-primary submit-btn" type="submit">Send enquiry</button>
         <p class="form-note" id="fmsg" role="status" style="display:none;"></p>
       </form>
     </div>
@@ -424,6 +425,7 @@ footer{border-top:1px solid var(--line); padding:50px 0 30px;}
       <div class="f-links">
         <div class="f-col"><h5>AGENCY</h5><a href="#services">Services</a><a href="#why">Why us</a><a href="#process">Process</a></div>
         <div class="f-col"><h5>CONTACT</h5><a href="#contact">Get in touch</a><span class="addr">89 Grange Road, 4 George Court<br>Hayes, UB3 2RS</span><a href="mailto:hello@productionhub.space">hello@productionhub.space</a></div>
+        <div class="f-col"><h5>LEGAL</h5><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Website terms</a></div>
         <div class="f-col" style="width:60px;">
           <svg viewBox="0 0 120 140" width="56" xmlns="http://www.w3.org/2000/svg">
             <circle cx="60" cy="52" r="48" fill="#131316" stroke="#c9a24a" stroke-width="3"/>
@@ -435,7 +437,7 @@ footer{border-top:1px solid var(--line); padding:50px 0 30px;}
       </div>
     </div>
     <div class="f-bottom">
-      <span>&copy; 2024 Production Hub. Hayes, London, United Kingdom.</span>
+      <span>&copy; 2026 Production Hub. Hayes, London, United Kingdom.</span>
       <span style="color:var(--gold);">Ideas to impact &mdash; proudly British-made.</span>
     </div>
   </div>
